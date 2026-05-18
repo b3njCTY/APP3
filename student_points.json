@@ -1,0 +1,27 @@
+{
+  "total_points": 64,
+  "total_searches": 2,
+  "last_search_date": "2026-05-17",
+  "daily_searches": 2,
+  "history": [
+    {
+      "date": "2026-05-17",
+      "city": "Bordeaux",
+      "depart": "Musée d'Aquitaine",
+      "arrivee": "Barrière de Bègles",
+      "points": 1,
+      "time_seconds": 480,
+      "correspondences": 0
+    },
+    {
+      "date": "2026-05-17",
+      "city": "Bordeaux",
+      "depart": "Grand Parc",
+      "arrivee": "Gare Saint-Jean",
+      "points": 63,
+      "time_seconds": 2520,
+      "correspondences": 3
+    }
+  ],
+  "student_name": "Etudiant"
+}
